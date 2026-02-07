@@ -1,0 +1,9 @@
+streamlit
+openai
+numpy
+pyttsx3
+pandas
+python-dotenv
+PyPDF2
+
+
